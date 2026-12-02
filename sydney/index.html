@@ -24,7 +24,7 @@
 <div class="plus">+</div>
 <div class="pbox"><div class="n">$115</div><div class="l">Per cube</div><div class="s">Per cubic metre we load.</div></div>
 </div><div class="cta"><a class="btn pri" href="https://junk.com.au/get-a-quote/">Get a Quote</a><a class="btn sec" href="https://junk.com.au/book-a-pickup/">Book a Pickup</a></div>
-<div class="switch"><a class="pill" href="../brisbane/">Brisbane</a><a class="pill" href="../victoria/">Victoria</a><a class="pill on" href="../sydney/">Sydney</a></div>
+<div class="switch"><a class="pill" href="../brisbane/">Brisbane, Gold Coast, Sunshine Coast</a><a class="pill" href="../canberra/">Canberra</a><a class="pill on" href="../sydney/">Sydney</a><a class="pill" href="../geelong-melbourne/">Geelong, Melbourne</a></div>
 </div></div>
 
 <section><div class="wrap">
@@ -50,6 +50,19 @@
 <h3 style="margin-top:22px">Sources</h3><ul><li><a href="https://cleanaway.bynder.com/asset/f1c8a4fa-ded8-459b-96fe-89aa568fe8fa/Waste-charges-and-services-1-7-2026-Final.pdf" rel="noopener" target="_blank">Cleanaway: waste charges and services from 1 July 2026 (PDF)</a></li><li><a href="https://bundlewaste.com.au/resources/sydney-tip-fees" rel="noopener" target="_blank">Sydney tip fees 2026&ndash;27 summary (Bundle Waste)</a></li>
 <li><a href="https://www.bunnings.com.au/for-hire-6-x-4-box-trailer-24hr_p5470209" rel="noopener" target="_blank">Bunnings: 6x4 box trailer hire</a></li></ul></div>
 </div></section>
+
+<section><div class="wrap">
+<span class="eyebrow">Work out your price</span>
+<h2>How many cubes <em>have you got?</em></h2>
+<div class="calc">
+<div><h3>Cubic metres of junk</h3>
+<div class="stepper"><button class="step" id="less" type="button" aria-label="One cube less">&minus;</button>
+<div class="qty" id="qty" aria-live="polite">1<small>cubes</small></div>
+<button class="step" id="more" type="button" aria-label="One cube more">+</button></div>
+<p class="hint">One cube is 1 m x 1 m x 1 m. That is about one level 6x4 trailer.</p></div>
+<div><div class="total" id="total" aria-live="polite">$214</div><div class="sum" id="sum">$99 call-out + 1 x $115</div>
+<div class="cta" style="margin-top:18px"><a class="btn pri" href="https://junk.com.au/get-a-quote/">Get a Quote</a></div></div>
+</div></div></section>
 
 <section><div class="wrap">
 <span class="eyebrow">We do all the work</span>
@@ -79,5 +92,13 @@ We do not take asbestos or hazardous waste.</p>
 <p>Tip fees and hire prices are published rates checked on 2 December 2026. They change, so check the gate price before you go.</p></div>
 </div></div></footer>
 <div class="bar"><a class="btn sec" href="https://junk.com.au/book-a-pickup/">Book a Pickup</a><a class="btn pri" href="https://junk.com.au/get-a-quote/">Get a Quote</a></div>
-
+<script>
+(function(){var q=1,call=99,cube=115,max=30;
+var n=document.getElementById('qty'),t=document.getElementById('total'),s=document.getElementById('sum');
+function draw(){n.firstChild.nodeValue=q;t.textContent='$'+(call+cube*q).toLocaleString('en-AU');
+s.textContent='$99 call-out + '+q+' x $115';}
+document.getElementById('less').addEventListener('click',function(){if(q>1){q--;draw();}});
+document.getElementById('more').addEventListener('click',function(){if(q<max){q++;draw();}});
+draw();})();
+</script>
 </body></html>
